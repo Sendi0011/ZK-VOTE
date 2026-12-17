@@ -23,4 +23,4 @@ jobs:
           fi
           echo "✅ No console.log usage found."
       - name: Run ESLint
-        run: npm run lint || echo "ESLint not configured, skipping"
+        run: npm run lint
